@@ -45,6 +45,10 @@ It uses an MQ-2 gas sensor to monitor gas levels and displays the sensor reading
 ## Simulation
 Developed and tested using the Wokwi Simulator.
 
+## Wokwi Simulation
+
+[Click here to view the project](https://wokwi.com/projects/483210813937384449)
+
 ## Author
 Shalini M K
 
